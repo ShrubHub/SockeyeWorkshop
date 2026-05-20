@@ -8,5 +8,5 @@ In this workshop, we will introduce how to use high-performance computing plat
 
 Each demo from this workshop has its own folders which contain the R code and the job bash script for each of the demo jobs:
 * `hello_world`: A job which demonstrates running R code. `hello` is printed to standard output
-* 'write_file`: A job which demonstrates reading files and writing output files. Data is read from `fake_data.csv`, an average is computed, and the output value is saved to `mean.txt`
+* `write_file`: A job which demonstrates reading files and writing output files. Data is read from `fake_data.csv`, an average is computed, and the output value is saved to `mean.txt`
 
